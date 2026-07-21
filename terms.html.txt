@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Términos y Condiciones - NutriCentro</title>
+
+<style>
+body{
+font-family:Arial;
+max-width:900px;
+margin:auto;
+padding:40px;
+line-height:1.7;
+background:#f7faf8;
+color:#333;
+}
+
+h1{
+color:#2E7D32;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Términos y Condiciones</h1>
+
+<p>
+Última actualización: Julio 2026
+</p>
+
+<p>
+Al utilizar los servicios de NutriCentro, el usuario acepta recibir comunicaciones relacionadas con su atención.
+</p>
+
+<ul>
+
+<li>Confirmación de turnos.</li>
+
+<li>Recordatorios.</li>
+
+<li>Cancelaciones.</li>
+
+<li>Reprogramaciones.</li>
+
+</ul>
+
+<p>
+
+El usuario podrá solicitar dejar de recibir comunicaciones cuando lo desee.
+
+</p>
+
+<h2>Contacto</h2>
+
+<p>
+
+nutricentrojm@gmail.com
+
+</p>
+
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NutriCentro</title>
+
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+    line-height:1.7;
+    background:#f7faf8;
+    color:#333;
+}
+h1{
+    color:#2E7D32;
+}
+a{
+    color:#2E7D32;
+}
+.card{
+    background:white;
+    border-radius:10px;
+    padding:30px;
+    box-shadow:0 0 10px rgba(0,0,0,.08);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>NutriCentro</h1>
+
+<p>
+Sitio informativo del sistema de gestión NutriCentro.
+</p>
+
+<h2>Documentación</h2>
+
+<ul>
+<li><a href="privacy.html">Política de Privacidad</a></li>
+<li><a href="terms.html">Términos y Condiciones</a></li>
+</ul>
+
+<p>
+Contacto:
+<a href="mailto:nutricentrojm@gmail.com">
+nutricentrojm@gmail.com
+</a>
+</p>
+
+</div>
+
+</body>
+</html>
